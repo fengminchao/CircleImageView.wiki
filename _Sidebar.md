@@ -4,7 +4,7 @@
      * [JVM](JVM)
  - [高级类库](Java/Advanced-Lib/README.md)
 
-**[调试排错]**
+**调试排错**
    * [IDE Debug](Java/basic.md)
    * [Hierarchy Viewer](Hierarchy_Viewer)
 
